@@ -1,0 +1,6 @@
+{
+  "name": "Kathmandu Local Bus Tracker",
+  "description": "An interactive real-time tracker and recorder for all local buses in Kathmandu. View routes, report/record locations, see ETAs, and get AI traffic congestion forecast reports.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
